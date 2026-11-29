@@ -230,7 +230,7 @@ namespace {
             }
         }
 
-        auto verSpr = geode::ButtonSprite::create("Versions", "goldFont.fnt", "GJ_button_01.png", 0.65f);
+        auto verSpr = ButtonSprite::create("Versions", "goldFont.fnt", "GJ_button_01.png", 0.65f);
         auto verBtn = CCMenuItemSpriteExtra::create(
             verSpr,
             getCallbacks(),
