@@ -1,0 +1,30 @@
+name: Build Geode Mod (Android64)
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+    branches: ["**"]
+  workflow_dispatch:
+
+jobs:
+  build-android64:
+    name: Build Android64
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build Geode mod for Android64
+        id: build
+        uses: geode-sdk/build-geode-mod@main
+        with:
+          sdk: v5.11.2
+          target: Android64
+
+      - name: Upload .geode artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: purpleperson354.geodeindexes-android64
+          path: ${{ steps.build.outputs.build-output }}
+          
