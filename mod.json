@@ -1,0 +1,22 @@
+{
+	"geode": "5.11.2",
+	"gd": {
+		"android": "*",
+		"win": "*",
+		"mac": "*",
+		"ios": "*"
+	},
+	"id": "purpleperson354.geodeindexes",
+	"name": "Geode Indexes",
+	"version": "v1.0.0",
+	"developer": "purpleperson354",
+	"description": "Manage multiple Geode mod indexes and GitHub repo lists simultaneously, and browse or install any mod version across Geometry Dash updates.",
+	"settings": {
+		"auto-merge-on-startup": {
+			"type": "bool",
+			"name": "Auto-Sync Indexes on Launch",
+			"description": "Automatically refresh enabled Geode API indexes and GitHub repository lists when the game starts.",
+			"default": true
+		}
+	}
+}
